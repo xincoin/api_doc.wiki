@@ -7,7 +7,7 @@
 
 ### REST交易API
 
-* 获取个人资产信息 get_account_info
+* 获取个人资产信息 [get_account_info](123)
 * 获取所有正在进行的委托 get_orders
 * 获取委托详情 order_info
 * 买入 buy
@@ -30,7 +30,7 @@
 * 分时行情图 Interval
 * 实时行情图 Candlestick-Chart
 * 买卖盘和实时成交数据 Order-Book-and-TAS
-### FIX行情交易API（V2）(只支持人民币现货交易)
+## FIX行情交易API（V2）(只支持人民币现货交易)
 
 * 币FIX API简介General
 * 会话管理 Session
@@ -38,7 +38,7 @@
 * 行情接口 Market-Data-Interface
 * 异常返回消息FIX-v2-Reject
 * API参考实例 API-instances
-### WebSocket行情API
+## WebSocket行情API
 
 * 引言 General
 * 行情API使用说明 Market-API-introduction
