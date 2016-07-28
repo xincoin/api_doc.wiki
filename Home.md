@@ -7,7 +7,7 @@
 
 ### REST交易API
 
-* 获取个人资产信息 [get_account_info](123)
+* 获取新币网实时价格 [getPrice](getPrice)
 * 获取所有正在进行的委托 get_orders
 * 获取委托详情 order_info
 * 买入 buy
