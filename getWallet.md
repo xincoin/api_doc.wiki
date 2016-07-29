@@ -16,7 +16,7 @@
 accessToken用户登录后获取的授权令牌
 
 完整请求实例：
-/api/mobile/userinfo/getWallet.do?accessToken=a4234a20bc59424e897a19fb33568123553e9d93b072d6376dbd4f994144974a
+/api/mobile/userinfo/getWallet.do?accessToken=a4234a20bc59424e897a19fb33568123553e9d93b072d63745634f994144974a
 
 
 
