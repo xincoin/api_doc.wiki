@@ -10,7 +10,7 @@
 
 请求路径：/api/mobile/authorize/getToken.do
 
-请求参数：requestBody--由以下参数内容组合成JSON格式，经AES算法加密获得
+请求参数：requestBody由以下参数内容组合成JSON字符串，经AES算法加密获得，AES密钥由平台分配
 
 请求参数内容：
 
