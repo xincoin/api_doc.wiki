@@ -26,10 +26,10 @@ accessToken用户登录后获取的授权令牌
 ---|-----|---
 **message**|返回信息| 
 **code**|返回码| 
-**data** |totalRmb|人民币余额
- |latestDealPrize|最新价格
- |higestBuyPrize|最高买入价格
- |lowestSellPrize|最低卖出价格
+**data** |coin|币种(包括RMB人民币)
+ |total|账户总余额
+ |frozen|最高买入价格
+
 
 调用返回实例：
 
@@ -40,12 +40,12 @@ accessToken用户登录后获取的授权令牌
         {
             "total": "35491.2809",
             "coin": "RMB",
-            "frozen": "-4033.8097"
+            "frozen": "4033.8097"
         },
         {
             "total": "9577.6329",
             "coin": "BTC",
-            "frozen": ".0000"
+            "frozen": "0.0000"
         }
         ]
     }
