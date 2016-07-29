@@ -34,8 +34,19 @@ accessToken用户登录后获取的授权令牌
 调用返回实例：
 
     {
-        "message": "success",
-        "data": "{\"totalGCI\":\"9577.632933\",\"frozenGCI\":\".000001\",\"totalRmb\":\"35491.280946\",\"frozenRmb\":\"-4033.809651\"}",
-        "code": "1"
+    "code": "1",
+    "message": "success",
+    "data": [
+        {
+            "total": "35491.2809",
+            "coin": "RMB",
+            "frozen": "-4033.8097"
+        },
+        {
+            "total": "9577.6329",
+            "coin": "BTC",
+            "frozen": ".0000"
+        }
+        ]
     }
 
