@@ -37,7 +37,7 @@ data|登录令牌token
 
     {
         "message": "success",
-        "data": "8fe66583693046e683058939670a24fc053e9d93b072d6376dbd4f994144974a",
+        "data": "8fe6658369378678683058939670a24fc053e9d93b072d6376dbd4f994144974a",
         "code": "1"
     }
 
