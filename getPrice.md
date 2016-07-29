@@ -19,7 +19,7 @@ appId |必填| 由新币网交易平台进行分配
 timestamp |必填| 时间戳格式(yyyyMMddHHmmss)
 sign |必填 |验证签名，加密方法：md5(appId+timestamp+appkey(新币网交易平台分配))
 
-请求完整实例：
+完整请求实例：
 /api/mobile/basedata/getPrice.do?appId=123456&timestamp=20160729153212&sign=987654321sdas2dAeq123
 
 
