@@ -27,8 +27,8 @@ accessToken用户登录后获取的授权令牌
 **message**|返回信息| 
 **code**|返回码| 
 **data** |coin|币种(包括RMB人民币)
- |total|账户总余额
- |frozen|账户冻结余额
+ |total|币种余额
+ |frozen|币种冻结余额
 
 
 调用返回实例：
