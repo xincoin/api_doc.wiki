@@ -26,14 +26,17 @@ sign |必填 |验证签名，加密方法：md5(appId+timestamp+appkey(新币网
 
 ###返回
 
-字段名|描述
----|---
-coinName|虚拟币名称
-latestDealPrize|最新价格
-higestBuyPrize|最高买入价格
-lowestSellPrize|最低卖出价格
+字段名|描述|
+---|-----|---
+message|返回信息|.
+code|返回码|.
+ |coinName|虚拟币名称
+ |latestDealPrize|最新价格
+ |higestBuyPrize|最高买入价格
+ |lowestSellPrize|最低卖出价格
 
 调用返回实例：
+
 {
     "message": "call api success",
     "code": "1",
