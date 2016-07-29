@@ -8,3 +8,4 @@
 ### API
 * 登录授权 [authorize](authorize)
 * 获取新币网实时价格 [getPrice](getPrice)
+* 获取钱包信息 [getWallet](getWallet)
