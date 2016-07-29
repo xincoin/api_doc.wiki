@@ -36,7 +36,7 @@ data|登录令牌token
 返回实例
 
     {
-        "message": "call api success",
+        "message": "success",
         "data": "8fe66583693046e683058939670a24fc053e9d93b072d6376dbd4f994144974a",
         "code": "1"
     }
