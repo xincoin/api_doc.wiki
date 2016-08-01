@@ -14,7 +14,7 @@
 
 accessToken用户登录后获取的授权令牌
 
-完整请求实例： /api/v1/userinfo/getRechargeAddr.do?accessToken=a4234a20bc59424e897a19fb33568123553e9d93b072d63745634f994144974a
+完整请求实例： /api/v1/userinfo/getRechargeAddr.do?accessToken=66234a20bc59424e897a19fb33568123553e9d93b072d63745634f994144974a
 
 ###返回
 
