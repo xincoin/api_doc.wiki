@@ -11,6 +11,7 @@ code代码含义：
 
 **code**|**message**|**描述**
 ---|---|---
+1|success|成功
 1000|parameters error|参数错误
 1001|appId or appKey error|AppId或appKey错误
 1002|loginName format error|登录名格式错误
