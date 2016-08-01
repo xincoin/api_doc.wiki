@@ -1,9 +1,9 @@
 ## REST API
 ### 简介
-* 请求过程 [Trade-API-Method](123)
-* 代码示例 [Code-Instance](123)
-* 错误代码 [Error-Code](123)
-* 获取访问密钥 [Create-Access-Key](123)
+* 请求过程 [Trade-API-Method]
+* 代码示例 [Code-Instance]
+* 错误代码 [Error-Code]
+* 获取访问密钥 [Create-Access-Key]
 
 ### API
 * 登录授权 [authorize](authorize)
