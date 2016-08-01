@@ -9,14 +9,14 @@
 
 ###请求
 
-请求路径：/api/v1/userinfo/get.do
+请求路径：/api/v1/userinfo/getUserInfo.do
 
 参数列表：
 
 accessToken用户登录后获取的授权令牌
 
 完整请求实例：
-/api/v1/userinfo/get.do?accessToken=a4234a20bc59424e897a19fb33568123553e9d93b072d63745634f994144974a
+/api/v1/userinfo/getUserInfo.do?accessToken=a4234a20bc59424e897a19fb33568123553e9d93b072d63745634f994144974a
 
 ###返回
 
