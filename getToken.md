@@ -8,7 +8,7 @@
 
 ###请求
 
-请求路径：/api/mobile/authorize/getToken.do
+请求路径：/api/v1/authorize/getToken.do
 
 请求参数：requestBody由以下参数内容组合成JSON字符串，经AES算法加密获得，AES密钥由平台分配
 
@@ -22,7 +22,7 @@ loginName|必填|新币网登录账户
 password|必填|密码
 timestamp|必填|时间戳格式(yyyyMMddHHmmss)
 
-完整请求实例：/api/mobile/authorize/getToken.do?requestBody=64A42B7C8BCA1647DBAA4AEE98C7693B9......
+完整请求实例：/api/v1/authorize/getToken.do?requestBody=64A42B7C8BCA1647DBAA4AEE98C7693B9......
 
 
 ###返回
