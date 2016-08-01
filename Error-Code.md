@@ -23,8 +23,8 @@ code代码含义：
 1102|user disabled|用户被禁用
 1103|user unbind telephone|用户被禁用
 **短信验证错误返回码**| |
-1201"|send message interval 120s|短信发送频率120秒
-1202"|message code not match|验证码不匹配
+1201|send message interval 120s|短信发送频率120秒
+1202|message code not match|验证码不匹配
 **Token错误码**| |
 1900|Token error|令牌错误
 1901|Token invalid|令牌失效
