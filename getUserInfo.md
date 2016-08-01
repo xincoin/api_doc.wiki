@@ -37,6 +37,6 @@ accessToken用户登录后获取的授权令牌
 
     {
         "message": "success",
-        "data": "{"nickName":"小明","email":"","userId":"111","telephone":"134********","hasRealValidate":"1","lastLoginTime":"2016-06-18 09:10:54","registerTime":"2016-06-18 09:10:54","loginName":"xiaoming"}",
+        "data": "{"nickName":"小明","email":"","userId":"111","telephone":"13411111111","hasRealValidate":"1","lastLoginTime":"2016-06-18 09:10:54","registerTime":"2016-06-18 09:10:54","loginName":"xiaoming"}",
         "code": "1"
     }
