@@ -32,8 +32,8 @@ accessToken用户登录后获取的授权令牌
         "message": "success",
         "data": [
             {
-                "address": "gZd3AQJ7QVTJ1ViQQbnBttDU4sWoDLbnWK",
-                "coin": "GCI"
+                "address": "gZd3AQJ7QVTJ7ViQQCDBttDU4sWoDLbnhh",
+                "coin": "BTC"
             }
         ],
     }
