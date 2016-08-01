@@ -16,7 +16,7 @@
 accessToken用户登录后获取的授权令牌
 
 完整请求实例：
-/api/v1/userinfo/getUserInfo.do?accessToken=a4234a20bc59424e897a19fb33568123553e9d93b072d63745634f994144974a
+/api/v1/userinfo/getUserInfo.do?accessToken=12345620bc59424e897a19fb33568123553e9d93b072d63745634f994144974a
 
 ###返回
 
@@ -37,6 +37,6 @@ accessToken用户登录后获取的授权令牌
 
     {
         "message": "success",
-        "data": "{"nickName":"13428906647","email":"","userId":"108","telephone":"13428906655","hasRealValidate":"1","lastLoginTime":"2016-06-18 09:10:54","registerTime":"2016-06-18 09:10:54","loginName":"13428906655"}",
+        "data": "{"nickName":"小明","email":"","userId":"111","telephone":"134********","hasRealValidate":"1","lastLoginTime":"2016-06-18 09:10:54","registerTime":"2016-06-18 09:10:54","loginName":"xiaoming"}",
         "code": "1"
     }
