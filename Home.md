@@ -6,6 +6,6 @@
 * 获取访问密钥 [Create-Access-Key]
 
 ### API
-* 登录授权 [authorize](authorize)
+* 登录授权 [getToken](getToken)
 * 获取新币网实时价格 [getPrice](getPrice)
 * 获取钱包信息 [getWallet](getWallet)
