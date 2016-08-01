@@ -2,14 +2,14 @@
 
 所有 API 方法在请求失败或遇到未知错误时会返回JSON格式的相关错误。
 
-**字段名|描述**
+**字段名**|**描述**
 ---|---
 code|错误代码
 message|错误消息内容
 
 code代码含义：
 
-**code|message|描述**
+**code**|**message**|**描述**
 ---|---|---
 1000|parameters error|参数错误
 1001|appId or appKey error|AppId或appKey错误
