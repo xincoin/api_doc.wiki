@@ -9,7 +9,7 @@
 
 ###请求
 
-请求路径：/api/mobile/basedata/getPrice.do
+请求路径：/api/v1/basedata/getPrice.do
 
 参数列表：
 
@@ -20,7 +20,7 @@
 **sign** |必填 |验证签名，加密方法：md5(appId+timestamp+appkey(新币网交易平台分配))
 
 完整请求实例：
-/api/mobile/basedata/getPrice.do?appId=123456&timestamp=20160729153212&sign=987654321sdas2dAeq123
+/api/v1/basedata/getPrice.do?appId=123456&timestamp=20160729153212&sign=987654321sdas2dAeq123
 
 
 
