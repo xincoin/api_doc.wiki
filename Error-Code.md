@@ -9,15 +9,22 @@ message|错误消息内容
 
 code代码含义：
 
-**code**|**message**|**描述**
+**code**|**message**|描述**
 ---|---|---
+**成功返回码**| |
 1|success|成功
+**参数错误基本错误**| |
 1000|parameters error|参数错误
 1001|appId or appKey error|AppId或appKey错误
-1002|loginName format error|登录名格式错误
-1006|Token error|令牌错误
-1007|Token invalid|令牌失效
-1008|username or password error|账户或密码错误
-1009|user disabled|用户被禁用
-1010|send message interval 120s|短信发送频率120秒
-1011|message code not match|短信验证码错误
+1002|decrypt error|内容解密错误
+**用户错误码**| |
+1100|loginName format error|登录名格式错误
+1101|username or password error|账户或密码错误
+1102|user disabled|用户被禁用
+1103|user unbind telephone|用户被禁用
+**短信验证码**| |
+1201"|send message interval 120s|短信发送频率120秒
+1202"|message code not match|验证码不匹配
+**Token错误码**| |
+1900|Token error|令牌错误
+1901|Token invalid|令牌失效
