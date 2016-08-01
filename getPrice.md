@@ -20,8 +20,7 @@
 **sign** |必填 |验证签名，加密方法：md5(appId+timestamp+appkey(新币网交易平台分配))
 
 完整请求实例：
-/api/v1/basedata/getPrice.do?appId=123456&timestamp=20160729153212&sign=987654321sdas2dAeq123
-
+/api/v1/basedata/getPrice.do?appId=123456&timestamp=20160729153212&sign=987654321sdas2dAeq123c7cc28473a0
 
 
 ###返回
