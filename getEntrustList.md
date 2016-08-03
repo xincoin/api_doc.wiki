@@ -7,7 +7,7 @@
 
 ###请求
 
-请求路径：/api/v1/trade/getEntrustList
+请求路径：/api/v1/trade/getEntrustList.do
 
 请求参数：
 
