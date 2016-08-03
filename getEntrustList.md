@@ -47,6 +47,6 @@ data|委托交易记录列表|
 
     {
         "message": "success",
-        "data": "{\"total\":49,\"dataList\":[{\"fee\":\"1.5\",\"amount\":\"433.4000\",\"orderNo\":\"577\",\"status\":\"完全成交\",\"coin\":\"BTC\",\"orderTime\":\"2016-07-26 05:25:20\",\"remark1\":\"\",\"type\":\"卖\",\"remark2\":\"\"}],\"pageNo\":1}",
+        "data": "{"total":49,"dataList":[{"fee":"1.5","amount":"433.4000","orderNo":"577","status":"完全成交","coin":"BTC","orderTime":"2016-07-26 05:25:20","remark1":"","type":"卖","remark2":""}],"pageNo":1}",
         "code": "1"
     }
