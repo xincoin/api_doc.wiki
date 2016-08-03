@@ -25,8 +25,62 @@
         }  
         return hs.toUpperCase();  
     }  
+## 2.PHP版本AES加密方法：
 
-## 2.授权接口Demo:
+$key = '123456';
+$str = "xiaomalover";
+//设置编码为utf8
+header("Content-type:text/html;charset=utf-8");
+//原始内容
+echo "原始内容：", $str, "<br/>";
+//加密
+$aes = Aes::encrypt($str, $key);
+echo "加密后内容：", $aes, "<br/>";
+//解密
+$des = Aes::decrypt($aes, $key);
+echo "解密后：", $des, "<br/>";
+
+
+public static function encrypt($input, $key)
+    {
+        $size = mcrypt_get_block_size(MCRYPT_RIJNDAEL_128, MCRYPT_MODE_ECB);
+        $input = self::pkcs5_pad($input, $size);
+        $td = mcrypt_module_open(MCRYPT_RIJNDAEL_128, '', MCRYPT_MODE_ECB, '');
+        $iv = mcrypt_create_iv(mcrypt_enc_get_iv_size($td), MCRYPT_RAND);
+        mcrypt_generic_init($td, $key, $iv);
+        $data = mcrypt_generic($td, $input);
+        mcrypt_generic_deinit($td);
+        mcrypt_module_close($td);
+        //方式一：base64编码
+        //$data = base64_encode($data);
+        //方式二：转16进制并转大写
+        $data = strtoupper(bin2hex($data));
+        return $data;
+    }
+
+    private static function pkcs5_pad($text, $blocksize)
+    {
+        $pad = $blocksize - (strlen($text) % $blocksize);
+        return $text . str_repeat(chr($pad), $pad);
+    }
+
+    public static function decrypt($sStr, $sKey)
+    {
+        $decrypted = mcrypt_decrypt(
+            MCRYPT_RIJNDAEL_128,
+            $sKey,
+            //base64_decode($sStr), //加密后base64处理的，base64解码
+            hex2bin(strtolower($sStr)), //加密后转16进制，变大写的，先转2进制，再转小写
+            MCRYPT_MODE_ECB
+        );
+
+        $dec_s = strlen($decrypted);
+        $padding = ord($decrypted[$dec_s - 1]);
+        $decrypted = substr($decrypted, 0, -$padding);
+        return $decrypted;
+    }
+
+## 3.授权接口Demo:
     public String testAuthorize(){
 	    String timestamp = dateformet.format(new Date());
         String sign = MD5.MD5Encode(appId + timestamp + appKey ) ;
