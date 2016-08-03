@@ -8,6 +8,7 @@
 ### API
 * 登录授权 [getToken](getToken)
 * 手机验证码登录授权[getToken2](getToken2)
+* 撤销授权[destroyToken](destroyToken)
 * 获取新币网实时价格 [getPrice](getPrice)
 * 获取用户基本信息 [getUserInfo](getUserInfo)
 * 获取钱包信息 [getWallet](getWallet)
