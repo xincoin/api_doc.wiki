@@ -48,6 +48,6 @@ data|委托交易记录列表|
 
     {
         "message": "success",
-        "data": "{\"total\":2,\"dataList\":[{\"fee\":\"0.0010\",\"amount\":\"0.0890\",\"orderNo\":\"214\",\"status\":\"提现成功\",\"coin\":\"GCI\",\"orderTime\":\"2016-04-09 11:01:04\",\"remark1\":\"\",\"type\":\"GCI提现\",\"remark2\":\"\"},{\"fee\":\"0.0010\",\"amount\":\"0.0890\",\"orderNo\":\"213\",\"status\":\"提现成功\",\"coin\":\"GCI\",\"orderTime\":\"2015-04-09 11:01:04\",\"remark1\":\"\",\"type\":\"GCI提现\",\"remark2\":\"\"}],\"pageNo\":1}",
+        "data": "{\"total\":2,\"dataList\":[{\"fee\":\"0.0010\",\"amount\":\"0.0890\",\"orderNo\":\"214\",\"status\":\"提现成功\",\"coin\":\"BTC\",\"orderTime\":\"2016-04-09 11:01:04\",\"remark1\":\"\",\"type\":\"BTC提现\",\"remark2\":\"\"},{\"fee\":\"0.0010\",\"amount\":\"0.0890\",\"orderNo\":\"213\",\"status\":\"提现成功\",\"coin\":\"BTC\",\"orderTime\":\"2015-04-09 11:01:04\",\"remark1\":\"\",\"type\":\"BTC提现\",\"remark2\":\"\"}],\"pageNo\":1}",
         "code": "1"
     }
