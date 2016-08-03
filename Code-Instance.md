@@ -27,19 +27,18 @@
     }  
 
 ## 2.授权接口Demo:
-
-                  String timestamp = dateformet.format(new Date());
-	          String sign = MD5.MD5Encode(appId + timestamp + appKey ) ;
+    String timestamp = dateformet.format(new Date());
+    String sign = MD5.MD5Encode(appId + timestamp + appKey ) ;
 	    	
-		  JSONObject checkJSONObject = new JSONObject();
-		  checkJSONObject.put("appId", appId);
-		  checkJSONObject.put("sign", sign);
-		  checkJSONObject.put("loginName", "*****");
-		  checkJSONObject.put("password", "122233311");
-		  checkJSONObject.put("timestamp",timestamp );
-		  
-		  String encodContent = AESUtils.encrypt(checkJSONObject.toString(),"test12345678");
-		  Map<String,String> paramsMap = new HashMap<String,String>();
-		  paramsMap.put("requestBody", encodContent);
-                 String response =  HttpClientHelper.callMethod(localURL + "?requestBody="+encodContent, paramsMap);
-                  System.out.println(response );
+    JSONObject checkJSONObject = new JSONObject();
+    checkJSONObject.put("appId", appId);
+    checkJSONObject.put("sign", sign);
+    checkJSONObject.put("loginName", "*****");
+    checkJSONObject.put("password", "122233311");
+    checkJSONObject.put("timestamp",timestamp );
+    		  
+    String encodContent = AESUtils.encrypt(checkJSONObject.toString(),"test12345678");
+    Map<String,String> paramsMap = new HashMap<String,String>();
+    paramsMap.put("requestBody", encodContent);
+    String response =  HttpClientHelper.callMethod(localURL + "?requestBody="+encodContent, paramsMap);
+    System.out.println(response );
