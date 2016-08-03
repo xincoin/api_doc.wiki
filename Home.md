@@ -18,8 +18,11 @@
 * 获取币种充值地址[getRechargeAddr](getRechargeAddr)
 * 获取币种提现地址[getWithdrawAddr](getWithdrawAddr)
 
-###获取交易记录(以下四个接口处理基本相同)
+###获取交易记录
 * 获取委托交易记录[getEntrustList](getEntrustList)
 * 获取人民币充值提现交易记录[getPaymentList](getPaymentList)
 * 获取虚拟币充值提现记录[getVirtualTradeList](getVirtualTradeList)
 * 获取转账交易记录[getTransportList](getTransportList)
+
+###交易接口
+* 内部转账[addTransfer](addTransfer)
