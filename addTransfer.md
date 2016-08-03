@@ -53,12 +53,12 @@ data|验证码发送结果
 ---|---
 message|返回信息 
 code|返回码
-data|
+data|交易订单号
 
 返回实例
 
     {
         "message": "success",
-        "data": "",
+        "data": "123",
         "code": "1"
     }
