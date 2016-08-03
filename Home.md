@@ -14,4 +14,7 @@
 * 获取钱包信息 [getWallet](getWallet)
 * 获取币种充值地址[getRechargeAddr](getRechargeAddr)
 * 获取币种提现地址[getWithdrawAddr](getWithdrawAddr)
-
+* 获取委托交易记录[getEntrustList](getEntrustList)
+* 获取RMB充值提现记录[getPaymentList](getPaymentList)
+* 获取虚拟币充值提现记录[getVirtualTradeList](getVirtualTradeList)
+* 获取转账交易记录[getTransportList](getTransportList)
