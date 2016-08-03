@@ -47,6 +47,6 @@ data|委托交易记录列表|
 
     {
         "message": "success",
-        "data": "{\"total\":1,\"dataList\":[{\"fee\":\"0.0000\",\"amount\":\"10000.0000\",\"orderNo\":\"118\",\"status\":\"尚未付款\",\"coin\":\"RMB\",\"orderTime\":\"2016-07-14 05:01:17\",\"remark1\":\"\",\"type\":\"F点充值\",\"remark2\":\"\"}],\"pageNo\":1}",
+        "data": "{"total":1,"dataList":[{"fee":"0.0000","amount":"10000.0000","orderNo":"118","status":"尚未付款","coin":"RMB","orderTime":"2016-07-14 05:01:17","remark1":"","type":"F点充值","remark2":""}],"pageNo":1}",
         "code": "1"
     }
