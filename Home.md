@@ -12,9 +12,9 @@
 ###获取基本信息
 * 获取新币网实时价格  [getPrice](getPrice)
 * 获取用户基本信息  [getUserInfo](getUserInfo)
-* 获取钱包信息  [getWallet](getWallet)
-* 获取币种充值地址  [getRechargeAddr](getRechargeAddr)
-* 获取币种提现地址  [getWithdrawAddr](getWithdrawAddr)
+* 获取用户钱包信息  [getWallet](getWallet)
+* 获取用户币种充值地址  [getRechargeAddr](getRechargeAddr)
+* 获取用户币种提现地址  [getWithdrawAddr](getWithdrawAddr)
 
 ###获取交易记录
 * 获取委托交易记录  [getEntrustList](getEntrustList)
