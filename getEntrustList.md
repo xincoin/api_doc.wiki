@@ -20,7 +20,7 @@
 
 字段名|是否必填|描述
 ---|---|---
-coin|必填|货币类型
+coin|必填|货币类型(大写币种英文字母，如:RMB、BTC)
 pageNo|必填|当前页
 
 完整请求实例：/api/v1/authorize/getToken.do?accessToken=1209312098093487hgdccvnBAA4AEE98C7693B9...&requestBody=64A42B7C8BCA1647DBAA4AEE98C7693B9...
