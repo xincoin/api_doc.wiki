@@ -23,7 +23,7 @@
 coin|必填|货币类型(大写币种英文字母，如:RMB、BTC)
 pageNo|必填|当前页
 
-完整请求实例：/api/v1/authorize/getToken.do?accessToken=1209312098093487hgdccvnBAA4AEE98C7693B9...&requestBody=39SDJF9ALJ920E984J0A920AA4AEE98C7693B9...
+完整请求实例：/api/v1/authorize/getPaymentList.do?accessToken=1209312098093487hgdccvnBAA4AEE98C7693B9...&requestBody=39SDJF9ALJ920E984J0A920AA4AEE98C7693B9...
 
 
 ###返回
