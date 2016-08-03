@@ -7,9 +7,10 @@
 
 ### API
 * 登录授权 [getToken](getToken)
+* 手机验证码登录授权[getToken2](getToken2)
 * 获取新币网实时价格 [getPrice](getPrice)
 * 获取用户基本信息 [getUserInfo](getUserInfo)
 * 获取钱包信息 [getWallet](getWallet)
 * 获取币种充值地址[getRechargeAddr](getRechargeAddr)
 * 获取币种提现地址[getWithdrawAddr](getWithdrawAddr)
-* 获取虚拟币网购实际价格[getEshopPrice](getEshopPrice)
+
