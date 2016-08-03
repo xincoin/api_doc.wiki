@@ -12,3 +12,4 @@
 * 获取钱包信息 [getWallet](getWallet)
 * 获取币种充值地址[getRechargeAddr](getRechargeAddr)
 * 获取币种提现地址[getWithdrawAddr](getWithdrawAddr)
+* 获取虚拟币网购实际价格[getEshopPrice](getEshopPrice)
