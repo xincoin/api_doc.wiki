@@ -33,11 +33,20 @@ pageNo|必填|当前页
 message|返回信息| 
 code|返回码|
 data|委托交易记录列表|
+ |orderNo|交易编号
+ |coin|交易币种
+ |type|交易类型
+ |amount|交易数量
+ |orderTime|交易时间
+ |fee|手续费
+ |status|交易状态
+ |remark1|备注1
+ |remark2|备注2
 
 返回实例
 
     {
         "message": "success",
-        "data": "8fe665836937867868305893966666666c053e9d93b072d6376dbd4f994144974a",
+        "data": "{\"total\":49,\"dataList\":[{\"fee\":\"1.5\",\"amount\":\"433.4000\",\"orderNo\":\"577\",\"status\":\"完全成交\",\"coin\":\"GCI\",\"orderTime\":\"2016-07-26 05:25:20\",\"remark1\":\"\",\"type\":\"卖\",\"remark2\":\"\"}],\"pageNo\":1}",
         "code": "1"
     }
