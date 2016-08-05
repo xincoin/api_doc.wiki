@@ -55,8 +55,8 @@ remark2|备注2
 
 返回实例
 
-{
-    "message": "success",
-    "data": "{"total":2,"dataList":[{"fee":"0.0010","amount":"9.9990","orderNo":"4","status":"交易成功","coin":"BTC","orderTime":"2016-08-03 12:17:31","remark1":"gZ61Jx2CTJL1wBbES2CsDBY4Ynj9FEF8sf","type":"转出BTC","remark2":""},{"fee":"0.0010","amount":"9.9990","orderNo":"3","status":"交易成功","coin":"BTC","orderTime":"2016-08-03 12:14:41","remark1":"gZ61Jx2CTJL1wBbES2CsDBY4Ynj9FEF8sf","type":"转出BTC","remark2":""}],"pageNo":1}",
-    "code": "1"
-}
+    {
+        "message": "success",
+        "data": "{"total":2,"dataList":[{"fee":"0.0010","amount":"9.9990","orderNo":"4","status":"交易成功","coin":"BTC","orderTime":"2016-08-03 12:17:31","remark1":"gZ61Jx2CTJL1wBbES2CsDBY4Ynj9FEF8sf","type":"转出BTC","remark2":""},{"fee":"0.0010","amount":"9.9990","orderNo":"3","status":"交易成功","coin":"BTC","orderTime":"2016-08-03 12:14:41","remark1":"gZ61Jx2CTJL1wBbES2CsDBY4Ynj9FEF8sf","type":"转出BTC","remark2":""}],"pageNo":1}",
+        "code": "1"
+    }
