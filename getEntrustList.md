@@ -33,15 +33,24 @@ pageNo|必填|当前页
 message|返回信息| 
 code|返回码|
 data|委托交易记录列表|
- |orderNo|交易编号
- |coin|交易币种
- |type|交易类型
- |amount|交易数量
- |orderTime|交易时间
- |fee|手续费
- |status|交易状态
- |remark1|备注1
- |remark2|备注2
+ |total|记录总数
+ |dataList|记录数据列表(包含内容请参考下表dataList)
+ |pageNo|页码
+
+**dataList:**
+
+字段|描述
+---|---
+orderNo|交易编号
+coin|交易币种
+type|交易类型
+amount|交易数量
+orderTime|交易时间
+fee|手续费
+status|交易状态
+remark1|备注1
+remark2|备注2
+
 
 返回实例
 
