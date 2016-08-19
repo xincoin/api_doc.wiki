@@ -21,3 +21,8 @@
 
 
 * [addTransfer](addTransfer)
+
+* [cloudServerList](cloudServerList)
+* [cloudprepareOrder](cloudprepareOrder)
+* [cloudaddOrder](cloudaddOrder)
+* [cloudearnLog](cloudearnLog)
