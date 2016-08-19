@@ -15,13 +15,11 @@
 * 获取用户币种充值地址  [getRechargeAddr](getRechargeAddr)
 * 获取用户币种提现地址  [getWithdrawAddr](getWithdrawAddr)
 
-###获取交易记录
+###交易接口
 * 获取用户委托交易记录  [getEntrustList](getEntrustList)
 * 获取用户人民币充值提现交易记录  [getPaymentList](getPaymentList)
 * 获取用户虚拟币充值提现交易记录  [getVirtualTradeList](getVirtualTradeList)
 * 获取用户转账交易记录  [getTransportList](getTransportList)
-
-###交易接口
 * 内部转账  [addTransfer](addTransfer)
 
 ###云矿机接口
