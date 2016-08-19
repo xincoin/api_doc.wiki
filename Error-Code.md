@@ -13,6 +13,9 @@ code代码含义：
 ---|---|---
 **成功返回码**| |
 1|success|成功
+**Token错误码**| |
+1900|Token error|令牌错误
+1901|Token invalid|令牌失效
 **参数错误基本错误返回码**| |
 1000|parameters error|参数错误
 1001|appId or appKey error|AppId或appKey错误
@@ -33,6 +36,7 @@ code代码含义：
 1303|trade coin type error|虚拟币类型错误
 1304|trade coin total not enough|账户该币种余额不足
 1305|trade coin wallet error|账户该币种钱包异常
-**Token错误码**| |
-1900|Token error|令牌错误
-1901|Token invalid|令牌失效
+**云矿机错误返回码**| |
+1401|least amount not enough|起购数量不足
+1402|left amount not enough|剩余数量不足
+1401|least amount not enough|超过担任限购数量
