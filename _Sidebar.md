@@ -18,8 +18,6 @@
 * [getPaymentList](getPaymentList)
 * [getVirtualTradeList](getVirtualTradeList)
 * [getTransportList](getTransportList)
-
-
 * [addTransfer](addTransfer)
 
 云矿机接口
