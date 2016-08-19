@@ -23,3 +23,9 @@
 
 ###交易接口
 * 内部转账  [addTransfer](addTransfer)
+
+###云矿机接口
+* 获取云矿机列表[cloudServerList](cloudServerList)
+* 投入矿机订单预览[cloudprepareOrder](cloudprepareOrder)
+* 投入矿机下单  [cloudaddOrder](cloudaddOrder)
+* 矿机收益日志  [cloudearnLog](cloudearnLog)
