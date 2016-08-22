@@ -16,7 +16,7 @@
 字段名|是否必填|描述
 ----|----|----
 **serverid** |必填| 云矿机ID
-**accessToken** |必填| 请求令牌
+**accessToken** |必填| 用户登录后获取的授权令牌
 
 完整请求实例：
 /api/v1/basedata/cloudserver/prepareOrder.do?serverid=1&accessToken=12345620bc59424e897a19fb33568123....
