@@ -24,4 +24,5 @@
 * [cloudServerList](cloudServerList)
 * [cloudprepareOrder](cloudprepareOrder)
 * [cloudaddOrder](cloudaddOrder)
+* [cloudgetUserCloud](cloudgetUserCloud)
 * [cloudearnLog](cloudearnLog)
