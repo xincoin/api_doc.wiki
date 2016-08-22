@@ -25,4 +25,4 @@
 * [cloudprepareOrder](cloudprepareOrder)
 * [cloudaddOrder](cloudaddOrder)
 * [cloudgetUserServer](cloudgetUserServer)
-* [cloudearnLog](cloudearnLog)
+* [cloudgetEarnsLog](cloudgetEarnsLog)
