@@ -25,7 +25,7 @@ appId|必填|由新币网交易平台进行分配
 sign|必填|验证签名，加密方法：md5(appId+timestamp+appkey(新币网交易平台分配))
 targetAddress|必填|收款人地址
 amount|必填|交易数量(实际到账会扣除手续费)
-tradePassword|必填|交易密码
+tradePassword|必填|md5加密后的交易密码
 coin|必填|虚拟币类型(大写英文BTC)
 timestamp|必填|时间戳格式(yyyyMMddHHmmss)
 randomCode|选填|手机验证码，第一次不需要提交，第二次必须提交
