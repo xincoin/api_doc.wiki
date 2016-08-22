@@ -27,4 +27,4 @@
 * 投入矿机订单预览  [cloudprepareOrder](cloudprepareOrder)
 * 投入矿机下单  [cloudaddOrder](cloudaddOrder)
 * 用户已投入矿机列表[cloudgetUserServer](cloudgetUserServer)
-* 矿机收益日志  [cloudearnLog](cloudearnLog)
+* 矿机收益日志  [cloudgetEarnsLog](cloudgetEarnsLog)
