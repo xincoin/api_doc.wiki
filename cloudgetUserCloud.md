@@ -9,14 +9,14 @@
 
 ###请求
 
-请求路径：/api/v1/cloudserver/getUserCloud.do
+请求路径：/api/v1/cloudserver/getUserServer.do
 
 参数列表：
 
 accessToken用户登录后获取的授权令牌
 
 完整请求实例：
-/api/v1/cloudserver/getUserCloud.do?accessToken=12345620bc59424e897a19fb3356...
+/api/v1/cloudserver/getUserServer.do?accessToken=12345620bc59424e897a19fb3356...
 
 ###返回
 
