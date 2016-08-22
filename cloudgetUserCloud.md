@@ -16,7 +16,7 @@
 accessToken用户登录后获取的授权令牌
 
 完整请求实例：
-/api/v1/cloudserver/getUserCloud?accessToken=12345620bc59424e897a19fb3356...
+/api/v1/cloudserver/getUserCloud.do?accessToken=12345620bc59424e897a19fb3356...
 
 ###返回
 
