@@ -35,6 +35,7 @@
  |desctiprtion|矿机描述
  |fvid|虚拟币ID
  |id|矿机ID
+ |name|矿机名称
  |languageType|语言类型默认1
  |lastUpdateTime|最后更新时间
  |leastLimit|起购数量
