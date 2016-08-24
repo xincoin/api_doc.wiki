@@ -9,7 +9,7 @@
 
 ###请求
 
-请求路径：/api/v1/basedata/cloudserver/prepareOrder.do
+请求路径：/api/v1/cloudserver/prepareOrder.do
 
 参数列表：
 
@@ -19,7 +19,7 @@
 **accessToken** |必填| 用户登录后获取的授权令牌
 
 完整请求实例：
-/api/v1/basedata/cloudserver/prepareOrder.do?serverid=1&accessToken=12345620bc59424e897a19fb33568123....
+/api/v1/cloudserver/prepareOrder.do?serverid=1&accessToken=12345620bc59424e897a19fb33568123....
 
 
 ###返回
