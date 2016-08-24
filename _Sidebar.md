@@ -3,7 +3,6 @@
 
 授权接口
 * [getToken](getToken)
-* [getToken2](getToken2)
 * [destroyToken](destroyToken)
 
 获取基本信息接口
