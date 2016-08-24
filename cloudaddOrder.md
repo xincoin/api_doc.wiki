@@ -11,7 +11,12 @@
 
 请求路径：/api/v1/cloudserver/addOrder.do
 
-参数列表：
+字段名|描述
+---|---
+accessToken|登录授权令牌
+requestBody|由以下参数内容组合成JSON字符串，经AES算法加密获得，AES密钥由平台分配
+
+请求参数内容：
 
 字段名|是否必填|描述
 ----|----|----
@@ -21,7 +26,7 @@
 **tradePassword** |交易密码|经MD5加密后的交易密码,加密方法有新币网提供
 
 完整请求实例：
-/api/v1/cloudserver/addOrder.do?serverid=1&accessToken=12345620bc59424e897a19fb33568123...&total=1000&tradePassword=e897a19fb33568123...
+/api/v1/cloudserver/addOrder.do?accessToken=1209312098093487hgdccvnBAA4AEE98C7693B9...&requestBody=39SDJF9ALJ920E984J0A920AA4AEE98C7693B9...
 
 
 ###返回
