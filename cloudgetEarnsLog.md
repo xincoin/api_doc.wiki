@@ -26,7 +26,7 @@ requestBody|由以下参数内容组合成JSON字符串，经AES算法加密获�
 **accessToken** |必填| 用户登录后获取的授权令牌
 
 完整请求实例：
-/api/v1/cloudserver/getEarns.do?pbid=15&startDate=2016-07-22&endDate=2016-08-22&accessToken=12345620bc59424e897a19fb3356...
+/api/v1/cloudserver/getEarns.do?accessToken=1209312098093487hgdccvnBAA4AEE98C7693B9...&requestBody=39SDJF9ALJ920E984J0A920AA4AEE98C7693B9...
 
 ###返回
 
