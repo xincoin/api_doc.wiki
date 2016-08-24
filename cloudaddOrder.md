@@ -9,7 +9,7 @@
 
 ###请求
 
-请求路径：/api/v1/basedata/cloudserver/addOrder.do
+请求路径：/api/v1/cloudserver/addOrder.do
 
 参数列表：
 
@@ -21,7 +21,7 @@
 **tradePassword** |交易密码|经MD5加密后的交易密码,加密方法有新币网提供
 
 完整请求实例：
-/api/v1/basedata/cloudserver//addOrder.do?serverid=1&accessToken=12345620bc59424e897a19fb33568123...&total=1000&tradePassword=e897a19fb33568123...
+/api/v1/cloudserver/addOrder.do?serverid=1&accessToken=12345620bc59424e897a19fb33568123...&total=1000&tradePassword=e897a19fb33568123...
 
 
 ###返回
