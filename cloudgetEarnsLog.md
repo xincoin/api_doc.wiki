@@ -11,7 +11,12 @@
 
 请求路径：/api/v1/cloudserver/getEarns.do
 
-参数列表：
+字段名|描述
+---|---
+accessToken|登录授权令牌
+requestBody|由以下参数内容组合成JSON字符串，经AES算法加密获得，AES密钥由平台分配
+
+请求参数内容：
 
 字段名|是否必填|描述
 ----|----|----
