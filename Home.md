@@ -4,7 +4,6 @@
 
 ## API
 ###授权
-* 登录授权  [getToken](getToken)
 * 手机验证码登录授权  [getToken2](getToken2)
 * 撤销授权  [destroyToken](destroyToken)
 
