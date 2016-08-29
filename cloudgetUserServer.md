@@ -27,7 +27,7 @@ accessToken用户登录后获取的授权令牌
 **data** |id|投入矿机记录ID
  |createTime|投入日期
  |earnPeriod|已收益天数
- |earnings|收益
+ |earnings|收益(挖矿数)
  |effectTime|生效日期
  |expiredTime|到期结算日期
  |lastUpdateTime|最后一次更新日期
