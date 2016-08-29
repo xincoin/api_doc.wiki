@@ -8,7 +8,7 @@
 
 ###请求
 
-请求路径：/api/v1/authorize/getToken2.do
+请求路径：/api/v1/authorize/getToken.do
 
 请求参数：requestBody由以下参数内容组合成JSON字符串，经AES算法加密获得，AES密钥由平台分配
 
@@ -22,7 +22,7 @@ loginName|必填|新币网登录账户
 timestamp|必填|时间戳格式(yyyyMMddHHmmss)
 randomCode|选填|手机验证码，第一次不需要提交，第二次必须提交
 
-完整请求实例：/api/v1/authorize/getToken2.do?requestBody=129E970548C58F71F0971C21555555F2F355BB668839FFE4768A......
+完整请求实例：/api/v1/authorize/getToken.do?requestBody=129E970548C58F71F0971C21555555F2F355BB668839FFE4768A......
 
 
 ###第一次请求返回
@@ -47,7 +47,7 @@ data|验证码发送结果
 ---|---
 message|返回信息 
 code|返回码
-data|登录令牌token2
+data|登录令牌token
 
 返回实例
 
